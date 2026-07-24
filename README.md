@@ -12,12 +12,20 @@
 
 To count the words in the notebook's markdown cells, run the included script in your terminal:
 
+### Basic usage
+
 ```bash
-# Basic usage
 python count_notebook_words.py [GROUP_9]_CSMODEL_MCO2.ipynb
+```
 
-# View a detailed per-cell breakdown
+### View a detailed per-cell breakdown
+
+```bash
 python count_notebook_words.py [GROUP_9]_CSMODEL_MCO2.ipynb --verbose
+```
 
-# Count multiple notebooks at once
+### Count multiple notebooks at once
+
+```bash
 python count_notebook_words.py notebook1.ipynb notebook2.ipynb
+```

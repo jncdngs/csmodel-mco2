@@ -1,4 +1,4 @@
-# To What Extent Do Financial Strain, Academic Stress, and Screentime Interactively Predict the Prevalence and Severity of Anxiety and Depression Among Adolescents?
+# To What Extent Do Financial Strain, Academic Strain, and Screentime Interactively Predict the Prevalence and Severity of Anxiety and Depression Among Adolescents?
 
 ## Dataset Instructions
 
